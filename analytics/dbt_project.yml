@@ -2,6 +2,9 @@ name: analytics
 
 profile: databricks
 
+flags:
+  static_analysis: "unsafe"
+
 clean-targets:
   - "target"
   - "dbt_packages"
