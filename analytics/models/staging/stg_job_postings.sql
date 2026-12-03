@@ -29,7 +29,7 @@ cleaned AS (
         job_schedule_type,
         job_work_from_home,
         search_time,
-        search_date,
+        search_date as searched_at,
         search_term,
         search_location,
         job_salary,
