@@ -35,6 +35,8 @@ models:
         description: Schedule as posted; null when the posting didn't say.
       - name: job_work_from_home
         description: True when the posting is flagged remote.
+      - name: searched_at
+        description: Time search 
       - name: search_date
         description: Date of the winning (latest) scrape; the incremental high-water mark.
       - name: salary_min
