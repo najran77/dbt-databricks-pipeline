@@ -67,7 +67,7 @@ The marts keep each job's **latest** scrape — the snapshot table keeps **every
 
 Structure, tests, and column descriptions were written along the way — the docs site is a rendering of work already done:
 
-**→ [lukebarousse.github.io/dbt-databricks-pipeline]()**
+**→ [najran77.github.io/dbt-databricks-pipeline](https://najran77.github.io/dbt-duckdb-pipeline/)**
 
 The site shows:
 
