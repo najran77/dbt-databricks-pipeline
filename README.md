@@ -23,7 +23,7 @@ rebuilt nightly by a scheduled job with zero secrets.
 | **Analyses** | questions, kept next to the models that answer them | [`analytics/analyses/`](analytics/analyses/) |
 
 ## ⚙️ The dbt Pipeline
-Raw scrapes flow through the medallion layers — raw → staging → intermediate → the star-schema marts — while snapshots capture history off staging. The lineage graph below is every model dbt builds:
+Raw scrapes flow through the medallion layers — raw → staging → intermediate → the star-schema marts — while snapshots capture history off staging. The lineage graph below is those relevant to the fact table buid:
 
 ![dbt lineage graph](img/lineage.png)
 
